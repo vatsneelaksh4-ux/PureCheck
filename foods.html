@@ -166,6 +166,19 @@ body{
     border:0;
 }
 
+.guide-fallback{
+    display:inline-block;
+    margin-top:14px;
+    color:var(--accent);
+    font-weight:600;
+    font-size:.9rem;
+    text-decoration:none;
+}
+
+.guide-fallback:hover{
+    text-decoration:underline;
+}
+
 </style>
 </head>
 
@@ -199,8 +212,9 @@ body{
         <h2>▶️ How to Use This Website</h2>
         <p>Watch this short guide to learn how to test your food samples.</p>
         <div class="video-wrap">
-           <iframe width="560" height="315" src="https://www.youtube.com/embed/Mhn30dVdym4?si=QLp88oyZVFTP3tkC" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            <iframe src="https://www.youtube.com/embed/Mhn30dVdym4" title="PureCheck guide video" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
         </div>
+        <a class="guide-fallback" href="https://youtu.be/Mhn30dVdym4" target="_blank" rel="noopener noreferrer">Video not loading? Watch it on YouTube</a>
     </div>
 
     <div class="grid">
